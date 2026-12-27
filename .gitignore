@@ -1,0 +1,15 @@
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+**/bin/
+**/obj/
+*.log
+*.zip
+*.csv
+config.json
+profiles.json
+traces/
+.venv/
+reader/
